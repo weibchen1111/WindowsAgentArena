@@ -161,6 +161,19 @@ def get_default_search_engine(env, config: Dict[str, str]):
         return "Google"
 
 
+def _close_chrome_windows(env, wait: float = 15):
+    """Closes Chrome as a user would (so it saves its state), and forcibly if it is still running after `wait` seconds."""
+    env.controller.execute_python_command(
+        "import subprocess, time\n"
+        "subprocess.run(['taskkill', '/IM', 'chrome.exe'], capture_output=True)\n"
+        f"end = time.time() + {wait}\n"
+        "while time.time() < end and b'chrome.exe' in subprocess.run(['tasklist', '/FI', 'IMAGENAME eq chrome.exe'], capture_output=True).stdout:\n"
+        "    time.sleep(1)\n"
+        "subprocess.run(['taskkill', '/F', '/IM', 'chrome.exe'], capture_output=True)\n"
+        "time.sleep(2)"
+    )
+
+
 def get_cookie_data(env, config: Dict[str, str]):
     """
     Get the cookies from the Chrome browser.
@@ -196,8 +209,15 @@ def get_cookie_data(env, config: Dict[str, str]):
         else:
             raise Exception('Unsupported operating system')
 
-    try:
+    content = env.controller.get_file(chrome_cookie_file_path)
+    if content is None and os_type == 'Windows':
+        # A running Chrome keeps its cookie database locked on Windows. Closing it gracefully also writes pending deletions.
+        _close_chrome_windows(env)
         content = env.controller.get_file(chrome_cookie_file_path)
+    if content is None:
+        # (None here used to read as "no cookies", which would score an unchecked state as cleaned)
+        raise RuntimeError(f"cannot read Chrome's cookie database {chrome_cookie_file_path}")
+    try:
         _path = os.path.join(env.cache_dir, config["dest"])
 
         with open(_path, "wb") as f:

@@ -1,0 +1,71 @@
+{
+  "id": "3299584d-8f11-4457-bf4c-ce98f7600250-osw",
+  "snapshot": "chrome",
+  "instruction": "On my surface pro whenever I launch Chrome it always opens \"funbrain.com.\" I don't want this. I cleared my cache but it still happens. What should I do?",
+  "source": "https://www.reddit.com/r/techsupport/comments/12zwymy/comment/jhtri65/?utm_source=share&utm_medium=web2x&context=3",
+  "config": [
+    {
+      "type": "launch",
+      "parameters": {
+        "command": [
+          "powershell",
+          "-Command",
+          "Stop-Process",
+          "-Name",
+          "chrome"
+        ]
+      }
+    },
+    {
+      "type": "sleep",
+      "parameters": {
+        "seconds": 1
+      }
+    },
+    {
+      "type": "execute",
+      "parameters": {
+        "command": [
+          "python",
+          "-c",
+          "import json, os; p = os.path.expandvars(r'%LOCALAPPDATA%\\Google\\Chrome\\User Data\\Default\\Preferences'); d = json.load(open(p, encoding='utf-8')) if os.path.exists(p) else {}; d['session'] = {'restore_on_startup': 4, 'startup_urls': ['http://funbrain.com/']}; os.makedirs(os.path.dirname(p), exist_ok=True); json.dump(d, open(p, 'w', encoding='utf-8'))"
+        ]
+      }
+    },
+    {
+      "type": "launch",
+      "parameters": {
+        "command": [
+          "google-chrome",
+          "--remote-debugging-port=1337",
+          "--force-renderer-accessibility"
+        ]
+      }
+    }
+  ],
+  "trajectory": "trajectories/",
+  "related_apps": [
+    "chrome"
+  ],
+  "evaluator": {
+    "func": "exact_match",
+    "result": {
+      "type": "new_startup_page"
+    },
+    "expected": {
+      "type": "rule",
+      "rules": {
+        "expected": "true"
+      }
+    }
+  },
+  "_ported_from": {
+    "osworld_id": "3299584d-8f11-4457-bf4c-ce98f7600250",
+    "rules": [
+      "chrome-accessibility-flag",
+      "override:chrome/3299584d-8f11-4457-bf4c-ce98f7600250",
+      "socat-dropped-caddy-proxies"
+    ],
+    "note": "jq (installed with apt) set Chrome's startup pages in Preferences; Python does the same edit on Windows, with Chrome closed"
+  }
+}

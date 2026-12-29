@@ -1,0 +1,804 @@
+{
+  "source": "https://github.com/xlang-ai/OSWorld (commit d8fa079)",
+  "tasks": {
+    "chrome/2ad9387a-65d8-4e33-ad5b-7580065a27ca-osw": {
+      "osworld_id": "2ad9387a-65d8-4e33-ad5b-7580065a27ca",
+      "rules": [
+        "chrome-accessibility-flag",
+        "pkill-to-Stop-Process",
+        "socat-dropped-caddy-proxies"
+      ],
+      "override": null,
+      "doubt": null
+    },
+    "chrome/6766f2b8-8a72-417f-a9e5-56fcaa735837-osw": {
+      "osworld_id": "6766f2b8-8a72-417f-a9e5-56fcaa735837",
+      "rules": [
+        "chrome-accessibility-flag",
+        "instruction-paths",
+        "override:chrome/6766f2b8-8a72-417f-a9e5-56fcaa735837",
+        "paths",
+        "socat-dropped-caddy-proxies"
+      ],
+      "override": "the setup installed unzip with apt; Windows extracts zip files itself",
+      "doubt": null
+    },
+    "chrome/3299584d-8f11-4457-bf4c-ce98f7600250-osw": {
+      "osworld_id": "3299584d-8f11-4457-bf4c-ce98f7600250",
+      "rules": [
+        "chrome-accessibility-flag",
+        "override:chrome/3299584d-8f11-4457-bf4c-ce98f7600250",
+        "socat-dropped-caddy-proxies"
+      ],
+      "override": "jq (installed with apt) set Chrome's startup pages in Preferences; Python does the same edit on Windows, with Chrome closed",
+      "doubt": "Preferences edit rewritten in Python; WAA's new_startup_page getter on Windows is untested with it"
+    },
+    "vs_code/6ed0a554-cbee-4b44-84ea-fd6c042f4fe1-osw": {
+      "osworld_id": "6ed0a554-cbee-4b44-84ea-fd6c042f4fe1",
+      "rules": [
+        "instruction-paths",
+        "mkdir-to-create_folder",
+        "paths"
+      ],
+      "override": null,
+      "doubt": "HIGH: WAA's check_json_settings ignores workspace_dir and compares 'folders' exactly; VS Code on Windows may write the paths differently, so a correct solution may score 0"
+    },
+    "vs_code/0512bb38-d531-4acf-9e7e-0add90816068-osw": {
+      "osworld_id": "0512bb38-d531-4acf-9e7e-0add90816068",
+      "rules": [
+        "grep-to-findstr",
+        "instruction-paths",
+        "paths"
+      ],
+      "override": null,
+      "doubt": null
+    },
+    "vlc/59f21cfb-0120-4326-b255-a5b827b38967-osw": {
+      "osworld_id": "59f21cfb-0120-4326-b255-a5b827b38967",
+      "rules": [
+        "paths",
+        "screen-size-at-runtime",
+        "vlc-shell-to-list"
+      ],
+      "override": null,
+      "doubt": null
+    },
+    "vlc/bba3381f-b5eb-4439-bd9e-80c22218d5a7-osw": {
+      "osworld_id": "bba3381f-b5eb-4439-bd9e-80c22218d5a7",
+      "rules": [
+        "screen-size-at-runtime",
+        "vlc-shell-to-list"
+      ],
+      "override": null,
+      "doubt": "streams from devstreaming-cdn.apple.com: needs internet in the VM"
+    },
+    "libreoffice_writer/66399b0d-8fda-4618-95c4-bfc6191617e9-osw": {
+      "osworld_id": "66399b0d-8fda-4618-95c4-bfc6191617e9",
+      "rules": [
+        "paths",
+        "window-title-em-dash"
+      ],
+      "override": null,
+      "doubt": null
+    },
+    "libreoffice_writer/6ada715d-3aae-4a32-a6a7-429b2e43fb93-osw": {
+      "osworld_id": "6ada715d-3aae-4a32-a6a7-429b2e43fb93",
+      "rules": [
+        "paths",
+        "window-title-em-dash"
+      ],
+      "override": null,
+      "doubt": null
+    },
+    "libreoffice_writer/8472fece-c7dd-4241-8d65-9b3cd1a0b568-osw": {
+      "osworld_id": "8472fece-c7dd-4241-8d65-9b3cd1a0b568",
+      "rules": [
+        "paths",
+        "window-title-em-dash"
+      ],
+      "override": null,
+      "doubt": null
+    },
+    "libreoffice_calc/357ef137-7eeb-4c80-a3bb-0951f26a8aff-osw": {
+      "osworld_id": "357ef137-7eeb-4c80-a3bb-0951f26a8aff",
+      "rules": [
+        "osworld-checker",
+        "paths",
+        "window-title-em-dash"
+      ],
+      "override": null,
+      "doubt": null
+    },
+    "libreoffice_calc/42e0a640-4f19-4b28-973d-729602b5a4a7-osw": {
+      "osworld_id": "42e0a640-4f19-4b28-973d-729602b5a4a7",
+      "rules": [
+        "osworld-checker",
+        "paths",
+        "window-title-em-dash"
+      ],
+      "override": null,
+      "doubt": null
+    },
+    "libreoffice_calc/51719eea-10bc-4246-a428-ac7c433dd4b3-osw": {
+      "osworld_id": "51719eea-10bc-4246-a428-ac7c433dd4b3",
+      "rules": [
+        "osworld-checker",
+        "paths",
+        "window-title-em-dash"
+      ],
+      "override": null,
+      "doubt": null
+    },
+    "libreoffice_calc/1954cced-e748-45c4-9c26-9855b97fbc5e-osw": {
+      "osworld_id": "1954cced-e748-45c4-9c26-9855b97fbc5e",
+      "rules": [
+        "osworld-checker",
+        "paths",
+        "window-title-em-dash"
+      ],
+      "override": null,
+      "doubt": null
+    },
+    "libreoffice_calc/3aaa4e37-dc91-482e-99af-132a612d40f3-osw": {
+      "osworld_id": "3aaa4e37-dc91-482e-99af-132a612d40f3",
+      "rules": [
+        "paths"
+      ],
+      "override": null,
+      "doubt": null
+    },
+    "libreoffice_calc/1273e544-688f-496b-8d89-3e0f40aa0606-osw": {
+      "osworld_id": "1273e544-688f-496b-8d89-3e0f40aa0606",
+      "rules": [
+        "osworld-checker",
+        "paths",
+        "window-title-em-dash"
+      ],
+      "override": null,
+      "doubt": null
+    },
+    "libreoffice_calc/12382c62-0cd1-4bf2-bdc8-1d20bf9b2371-osw": {
+      "osworld_id": "12382c62-0cd1-4bf2-bdc8-1d20bf9b2371",
+      "rules": [
+        "osworld-checker",
+        "paths",
+        "window-title-em-dash"
+      ],
+      "override": null,
+      "doubt": null
+    },
+    "libreoffice_calc/f9584479-3d0d-4c79-affa-9ad7afdd8850-osw": {
+      "osworld_id": "f9584479-3d0d-4c79-affa-9ad7afdd8850",
+      "rules": [
+        "osworld-checker",
+        "paths",
+        "window-title-em-dash"
+      ],
+      "override": null,
+      "doubt": null
+    },
+    "libreoffice_calc/535364ea-05bd-46ea-9937-9f55c68507e8-osw": {
+      "osworld_id": "535364ea-05bd-46ea-9937-9f55c68507e8",
+      "rules": [
+        "osworld-checker",
+        "paths",
+        "window-title-em-dash"
+      ],
+      "override": null,
+      "doubt": null
+    },
+    "libreoffice_calc/6054afcb-5bab-4702-90a0-b259b5d3217c-osw": {
+      "osworld_id": "6054afcb-5bab-4702-90a0-b259b5d3217c",
+      "rules": [
+        "osworld-checker",
+        "paths",
+        "window-title-em-dash"
+      ],
+      "override": null,
+      "doubt": null
+    },
+    "libreoffice_calc/abed40dc-063f-4598-8ba5-9fe749c0615d-osw": {
+      "osworld_id": "abed40dc-063f-4598-8ba5-9fe749c0615d",
+      "rules": [
+        "osworld-checker",
+        "paths",
+        "window-title-em-dash"
+      ],
+      "override": null,
+      "doubt": null
+    },
+    "libreoffice_calc/37608790-6147-45d0-9f20-1137bb35703d-osw": {
+      "osworld_id": "37608790-6147-45d0-9f20-1137bb35703d",
+      "rules": [
+        "osworld-checker",
+        "paths",
+        "window-title-em-dash"
+      ],
+      "override": null,
+      "doubt": null
+    },
+    "libreoffice_calc/d681960f-7bc3-4286-9913-a8812ba3261a-osw": {
+      "osworld_id": "d681960f-7bc3-4286-9913-a8812ba3261a",
+      "rules": [
+        "osworld-checker",
+        "paths",
+        "window-title-em-dash"
+      ],
+      "override": null,
+      "doubt": null
+    },
+    "libreoffice_calc/aa3a8974-2e85-438b-b29e-a64df44deb4b-osw": {
+      "osworld_id": "aa3a8974-2e85-438b-b29e-a64df44deb4b",
+      "rules": [
+        "paths"
+      ],
+      "override": null,
+      "doubt": null
+    },
+    "libreoffice_calc/51b11269-2ca8-4b2a-9163-f21758420e78-osw": {
+      "osworld_id": "51b11269-2ca8-4b2a-9163-f21758420e78",
+      "rules": [
+        "osworld-checker",
+        "paths",
+        "window-title-em-dash"
+      ],
+      "override": null,
+      "doubt": null
+    },
+    "libreoffice_calc/ecb0df7a-4e8d-4a03-b162-053391d3afaf-osw": {
+      "osworld_id": "ecb0df7a-4e8d-4a03-b162-053391d3afaf",
+      "rules": [
+        "osworld-checker",
+        "paths",
+        "window-title-em-dash"
+      ],
+      "override": null,
+      "doubt": null
+    },
+    "libreoffice_calc/a01fbce3-2793-461f-ab86-43680ccbae25-osw": {
+      "osworld_id": "a01fbce3-2793-461f-ab86-43680ccbae25",
+      "rules": [
+        "libreoffice-to-soffice.exe",
+        "osworld-checker",
+        "paths",
+        "window-title-em-dash"
+      ],
+      "override": null,
+      "doubt": "postconfig runs soffice --convert-to while the GUI instance is open; on Windows that may hand the job to the running instance or fail"
+    },
+    "libreoffice_calc/0326d92d-d218-48a8-9ca1-981cd6d064c7-osw": {
+      "osworld_id": "0326d92d-d218-48a8-9ca1-981cd6d064c7",
+      "rules": [
+        "osworld-checker",
+        "paths",
+        "window-title-em-dash"
+      ],
+      "override": null,
+      "doubt": null
+    },
+    "libreoffice_calc/4188d3a4-077d-46b7-9c86-23e1a036f6c1-osw": {
+      "osworld_id": "4188d3a4-077d-46b7-9c86-23e1a036f6c1",
+      "rules": [
+        "osworld-checker",
+        "paths",
+        "window-title-em-dash"
+      ],
+      "override": null,
+      "doubt": null
+    },
+    "libreoffice_calc/347ef137-7eeb-4c80-a3bb-0951f26a8aff-osw": {
+      "osworld_id": "347ef137-7eeb-4c80-a3bb-0951f26a8aff",
+      "rules": [
+        "osworld-checker",
+        "paths",
+        "window-title-em-dash"
+      ],
+      "override": null,
+      "doubt": null
+    },
+    "libreoffice_calc/eb03d19a-b88d-4de4-8a64-ca0ac66f426b-osw": {
+      "osworld_id": "eb03d19a-b88d-4de4-8a64-ca0ac66f426b",
+      "rules": [
+        "osworld-checker",
+        "paths",
+        "window-title-em-dash"
+      ],
+      "override": null,
+      "doubt": null
+    },
+    "libreoffice_calc/21df9241-f8d7-4509-b7f1-37e501a823f7-osw": {
+      "osworld_id": "21df9241-f8d7-4509-b7f1-37e501a823f7",
+      "rules": [
+        "libreoffice-to-soffice.exe",
+        "osworld-checker",
+        "paths",
+        "window-title-em-dash"
+      ],
+      "override": null,
+      "doubt": "postconfig runs soffice --convert-to while the GUI instance is open; on Windows that may hand the job to the running instance or fail"
+    },
+    "libreoffice_calc/a9f325aa-8c05-4e4f-8341-9e4358565f4f-osw": {
+      "osworld_id": "a9f325aa-8c05-4e4f-8341-9e4358565f4f",
+      "rules": [
+        "osworld-checker",
+        "paths",
+        "window-title-em-dash"
+      ],
+      "override": null,
+      "doubt": null
+    },
+    "libreoffice_calc/6e99a1ad-07d2-4b66-a1ce-ece6d99c20a5-osw": {
+      "osworld_id": "6e99a1ad-07d2-4b66-a1ce-ece6d99c20a5",
+      "rules": [
+        "libreoffice-to-soffice.exe",
+        "osworld-checker",
+        "paths",
+        "window-title-em-dash"
+      ],
+      "override": null,
+      "doubt": "postconfig runs soffice --convert-to while the GUI instance is open; on Windows that may hand the job to the running instance or fail"
+    },
+    "libreoffice_calc/4172ea6e-6b77-4edb-a9cc-c0014bd1603b-osw": {
+      "osworld_id": "4172ea6e-6b77-4edb-a9cc-c0014bd1603b",
+      "rules": [
+        "osworld-checker",
+        "paths",
+        "window-title-em-dash"
+      ],
+      "override": null,
+      "doubt": null
+    },
+    "libreoffice_calc/1334ca3e-f9e3-4db8-9ca7-b4c653be7d17-osw": {
+      "osworld_id": "1334ca3e-f9e3-4db8-9ca7-b4c653be7d17",
+      "rules": [
+        "osworld-checker",
+        "paths",
+        "window-title-em-dash"
+      ],
+      "override": null,
+      "doubt": null
+    },
+    "libreoffice_calc/3a7c8185-25c1-4941-bd7b-96e823c9f21f-osw": {
+      "osworld_id": "3a7c8185-25c1-4941-bd7b-96e823c9f21f",
+      "rules": [
+        "osworld-checker",
+        "paths",
+        "window-title-em-dash"
+      ],
+      "override": null,
+      "doubt": null
+    },
+    "libreoffice_impress/5d901039-a89c-4bfb-967b-bf66f4df075e-osw": {
+      "osworld_id": "5d901039-a89c-4bfb-967b-bf66f4df075e",
+      "rules": [
+        "osworld-checker",
+        "paths",
+        "window-title-em-dash"
+      ],
+      "override": null,
+      "doubt": null
+    },
+    "libreoffice_impress/550ce7e7-747b-495f-b122-acdc4d0b8e54-osw": {
+      "osworld_id": "550ce7e7-747b-495f-b122-acdc4d0b8e54",
+      "rules": [
+        "osworld-checker",
+        "paths",
+        "window-title-em-dash"
+      ],
+      "override": null,
+      "doubt": null
+    },
+    "libreoffice_impress/455d3c66-7dc6-4537-a39a-36d3e9119df7-osw": {
+      "osworld_id": "455d3c66-7dc6-4537-a39a-36d3e9119df7",
+      "rules": [
+        "paths",
+        "window-title-em-dash"
+      ],
+      "override": null,
+      "doubt": null
+    },
+    "libreoffice_impress/af23762e-2bfd-4a1d-aada-20fa8de9ce07-osw": {
+      "osworld_id": "af23762e-2bfd-4a1d-aada-20fa8de9ce07",
+      "rules": [
+        "osworld-checker",
+        "paths",
+        "window-title-em-dash"
+      ],
+      "override": null,
+      "doubt": null
+    },
+    "libreoffice_impress/c59742c0-4323-4b9d-8a02-723c251deaa0-osw": {
+      "osworld_id": "c59742c0-4323-4b9d-8a02-723c251deaa0",
+      "rules": [
+        "paths",
+        "window-title-em-dash"
+      ],
+      "override": null,
+      "doubt": "audio_in_slide getter and WAA's compare_audios (OSWorld's would be vlc.compare_audios); same name, check on validation"
+    },
+    "libreoffice_impress/9ec204e4-f0a3-42f8-8458-b772a6797cab-osw": {
+      "osworld_id": "9ec204e4-f0a3-42f8-8458-b772a6797cab",
+      "rules": [
+        "osworld-checker",
+        "paths",
+        "window-title-em-dash"
+      ],
+      "override": null,
+      "doubt": null
+    },
+    "libreoffice_impress/0f84bef9-9790-432e-92b7-eece357603fb-osw": {
+      "osworld_id": "0f84bef9-9790-432e-92b7-eece357603fb",
+      "rules": [
+        "osworld-checker",
+        "paths"
+      ],
+      "override": null,
+      "doubt": null
+    },
+    "libreoffice_impress/ce88f674-ab7a-43da-9201-468d38539e4a-osw": {
+      "osworld_id": "ce88f674-ab7a-43da-9201-468d38539e4a",
+      "rules": [
+        "osworld-checker",
+        "paths",
+        "window-title-em-dash"
+      ],
+      "override": null,
+      "doubt": null
+    },
+    "libreoffice_impress/3b27600c-3668-4abd-8f84-7bcdebbccbdb-osw": {
+      "osworld_id": "3b27600c-3668-4abd-8f84-7bcdebbccbdb",
+      "rules": [
+        "osworld-checker",
+        "paths",
+        "window-title-em-dash"
+      ],
+      "override": null,
+      "doubt": null
+    },
+    "libreoffice_impress/a097acff-6266-4291-9fbd-137af7ecd439-osw": {
+      "osworld_id": "a097acff-6266-4291-9fbd-137af7ecd439",
+      "rules": [
+        "osworld-checker",
+        "paths"
+      ],
+      "override": null,
+      "doubt": null
+    },
+    "libreoffice_impress/bf4e9888-f10f-47af-8dba-76413038b73c-osw": {
+      "osworld_id": "bf4e9888-f10f-47af-8dba-76413038b73c",
+      "rules": [
+        "instruction-paths",
+        "osworld-checker",
+        "paths",
+        "window-title-em-dash"
+      ],
+      "override": null,
+      "doubt": null
+    },
+    "libreoffice_impress/21760ecb-8f62-40d2-8d85-0cee5725cb72-osw": {
+      "osworld_id": "21760ecb-8f62-40d2-8d85-0cee5725cb72",
+      "rules": [
+        "osworld-checker",
+        "paths",
+        "screen-size-at-runtime",
+        "window-title-em-dash"
+      ],
+      "override": null,
+      "doubt": null
+    },
+    "libreoffice_impress/ac9bb6cb-1888-43ab-81e4-a98a547918cd-osw": {
+      "osworld_id": "ac9bb6cb-1888-43ab-81e4-a98a547918cd",
+      "rules": [
+        "osworld-checker",
+        "paths",
+        "window-title-em-dash"
+      ],
+      "override": null,
+      "doubt": null
+    },
+    "libreoffice_impress/2cd43775-7085-45d8-89fa-9e35c0a915cf-osw": {
+      "osworld_id": "2cd43775-7085-45d8-89fa-9e35c0a915cf",
+      "rules": [
+        "libreoffice-to-soffice.exe",
+        "osworld-checker",
+        "paths"
+      ],
+      "override": null,
+      "doubt": null
+    },
+    "libreoffice_impress/358aa0a7-6677-453f-ae35-e440f004c31e-osw": {
+      "osworld_id": "358aa0a7-6677-453f-ae35-e440f004c31e",
+      "rules": [
+        "osworld-checker",
+        "paths",
+        "window-title-em-dash"
+      ],
+      "override": null,
+      "doubt": null
+    },
+    "libreoffice_impress/73c99fb9-f828-43ce-b87a-01dc07faa224-osw": {
+      "osworld_id": "73c99fb9-f828-43ce-b87a-01dc07faa224",
+      "rules": [
+        "osworld-checker",
+        "paths",
+        "window-title-em-dash"
+      ],
+      "override": null,
+      "doubt": null
+    },
+    "libreoffice_impress/15aece23-a215-4579-91b4-69eec72e18da-osw": {
+      "osworld_id": "15aece23-a215-4579-91b4-69eec72e18da",
+      "rules": [
+        "osworld-checker",
+        "paths",
+        "window-title-em-dash"
+      ],
+      "override": null,
+      "doubt": null
+    },
+    "libreoffice_impress/986fc832-6af2-417c-8845-9272b3a1528b-osw": {
+      "osworld_id": "986fc832-6af2-417c-8845-9272b3a1528b",
+      "rules": [
+        "osworld-checker",
+        "paths",
+        "window-title-em-dash"
+      ],
+      "override": null,
+      "doubt": null
+    },
+    "libreoffice_impress/7dbc52a6-11e0-4c9a-a2cb-1e36cfda80d8-osw": {
+      "osworld_id": "7dbc52a6-11e0-4c9a-a2cb-1e36cfda80d8",
+      "rules": [
+        "osworld-checker",
+        "paths",
+        "window-title-em-dash"
+      ],
+      "override": null,
+      "doubt": null
+    },
+    "libreoffice_impress/841b50aa-df53-47bd-a73a-22d3a9f73160-osw": {
+      "osworld_id": "841b50aa-df53-47bd-a73a-22d3a9f73160",
+      "rules": [
+        "osworld-checker",
+        "paths",
+        "window-title-em-dash"
+      ],
+      "override": null,
+      "doubt": null
+    },
+    "libreoffice_impress/8979838c-54a5-4454-a2b8-3d135a1a5c8f-osw": {
+      "osworld_id": "8979838c-54a5-4454-a2b8-3d135a1a5c8f",
+      "rules": [
+        "osworld-checker",
+        "paths",
+        "window-title-em-dash"
+      ],
+      "override": null,
+      "doubt": null
+    },
+    "libreoffice_impress/b8adbc24-cef2-4b15-99d5-ecbe7ff445eb-osw": {
+      "osworld_id": "b8adbc24-cef2-4b15-99d5-ecbe7ff445eb",
+      "rules": [
+        "osworld-checker",
+        "paths",
+        "window-title-em-dash"
+      ],
+      "override": null,
+      "doubt": null
+    },
+    "libreoffice_impress/2b94c692-6abb-48ae-ab0b-b3e8a19cb340-osw": {
+      "osworld_id": "2b94c692-6abb-48ae-ab0b-b3e8a19cb340",
+      "rules": [
+        "osworld-checker",
+        "paths",
+        "window-title-em-dash"
+      ],
+      "override": null,
+      "doubt": null
+    },
+    "libreoffice_impress/9cf05d24-6bd9-4dae-8967-f67d88f5d38a-osw": {
+      "osworld_id": "9cf05d24-6bd9-4dae-8967-f67d88f5d38a",
+      "rules": [
+        "osworld-checker",
+        "paths",
+        "window-title-em-dash"
+      ],
+      "override": null,
+      "doubt": null
+    },
+    "libreoffice_impress/08aced46-45a2-48d7-993b-ed3fb5b32302-osw": {
+      "osworld_id": "08aced46-45a2-48d7-993b-ed3fb5b32302",
+      "rules": [
+        "osworld-checker",
+        "paths",
+        "window-title-em-dash"
+      ],
+      "override": null,
+      "doubt": null
+    },
+    "libreoffice_impress/edb61b14-a854-4bf5-a075-c8075c11293a-osw": {
+      "osworld_id": "edb61b14-a854-4bf5-a075-c8075c11293a",
+      "rules": [
+        "osworld-checker",
+        "paths",
+        "window-title-em-dash"
+      ],
+      "override": null,
+      "doubt": null
+    },
+    "libreoffice_impress/c82632a4-56b6-4db4-9dd1-3820ee3388e4-osw": {
+      "osworld_id": "c82632a4-56b6-4db4-9dd1-3820ee3388e4",
+      "rules": [
+        "osworld-checker",
+        "paths",
+        "window-title-em-dash"
+      ],
+      "override": null,
+      "doubt": null
+    },
+    "libreoffice_impress/39be0d19-634d-4475-8768-09c130f5425d-osw": {
+      "osworld_id": "39be0d19-634d-4475-8768-09c130f5425d",
+      "rules": [
+        "osworld-checker",
+        "paths",
+        "window-title-em-dash"
+      ],
+      "override": null,
+      "doubt": null
+    },
+    "libreoffice_impress/ac1b39ff-ee4d-4483-abce-c117e98942f0-osw": {
+      "osworld_id": "ac1b39ff-ee4d-4483-abce-c117e98942f0",
+      "rules": [
+        "osworld-checker",
+        "paths",
+        "window-title-em-dash"
+      ],
+      "override": null,
+      "doubt": null
+    },
+    "libreoffice_impress/f23acfd2-c485-4b7c-a1e7-d4303ddfe864-osw": {
+      "osworld_id": "f23acfd2-c485-4b7c-a1e7-d4303ddfe864",
+      "rules": [
+        "osworld-checker",
+        "paths",
+        "window-title-em-dash"
+      ],
+      "override": null,
+      "doubt": null
+    },
+    "libreoffice_impress/70bca0cc-c117-427e-b0be-4df7299ebeb6-osw": {
+      "osworld_id": "70bca0cc-c117-427e-b0be-4df7299ebeb6",
+      "rules": [
+        "osworld-checker",
+        "paths",
+        "window-title-em-dash"
+      ],
+      "override": null,
+      "doubt": null
+    },
+    "libreoffice_impress/af2d657a-e6b3-4c6a-9f67-9e3ed015974c-osw": {
+      "osworld_id": "af2d657a-e6b3-4c6a-9f67-9e3ed015974c",
+      "rules": [
+        "osworld-checker",
+        "paths",
+        "window-title-em-dash"
+      ],
+      "override": null,
+      "doubt": null
+    },
+    "libreoffice_impress/57667013-ea97-417c-9dce-2713091e6e2a-osw": {
+      "osworld_id": "57667013-ea97-417c-9dce-2713091e6e2a",
+      "rules": [
+        "osworld-checker",
+        "paths",
+        "window-title-em-dash"
+      ],
+      "override": null,
+      "doubt": null
+    },
+    "libreoffice_impress/0a211154-fda0-48d0-9274-eaac4ce5486d-osw": {
+      "osworld_id": "0a211154-fda0-48d0-9274-eaac4ce5486d",
+      "rules": [
+        "osworld-checker",
+        "paths",
+        "window-title-em-dash"
+      ],
+      "override": null,
+      "doubt": null
+    },
+    "libreoffice_impress/a53f80cd-4a90-4490-8310-097b011433f6-osw": {
+      "osworld_id": "a53f80cd-4a90-4490-8310-097b011433f6",
+      "rules": [
+        "osworld-checker",
+        "paths",
+        "window-title-em-dash"
+      ],
+      "override": null,
+      "doubt": null
+    },
+    "libreoffice_impress/7ae48c60-f143-4119-b659-15b8f485eb9a-osw": {
+      "osworld_id": "7ae48c60-f143-4119-b659-15b8f485eb9a",
+      "rules": [
+        "osworld-checker",
+        "paths",
+        "window-title-em-dash"
+      ],
+      "override": null,
+      "doubt": null
+    },
+    "libreoffice_impress/5cfb9197-e72b-454b-900e-c06b0c802b40-osw": {
+      "osworld_id": "5cfb9197-e72b-454b-900e-c06b0c802b40",
+      "rules": [
+        "osworld-checker",
+        "paths",
+        "window-title-em-dash"
+      ],
+      "override": null,
+      "doubt": null
+    },
+    "libreoffice_impress/05dd4c1d-c489-4c85-8389-a7836c4f0567-osw": {
+      "osworld_id": "05dd4c1d-c489-4c85-8389-a7836c4f0567",
+      "rules": [
+        "osworld-checker",
+        "paths",
+        "window-title-em-dash"
+      ],
+      "override": null,
+      "doubt": null
+    },
+    "libreoffice_impress/5c1a6c3d-c1b3-47cb-9b01-8d1b7544ffa1-osw": {
+      "osworld_id": "5c1a6c3d-c1b3-47cb-9b01-8d1b7544ffa1",
+      "rules": [
+        "osworld-checker",
+        "paths",
+        "window-title-em-dash"
+      ],
+      "override": null,
+      "doubt": null
+    },
+    "libreoffice_impress/e4ef0baf-4b52-4590-a47e-d4d464cca2d7-osw": {
+      "osworld_id": "e4ef0baf-4b52-4590-a47e-d4d464cca2d7",
+      "rules": [
+        "osworld-checker",
+        "paths",
+        "window-title-em-dash"
+      ],
+      "override": null,
+      "doubt": null
+    },
+    "libreoffice_impress/ed43c15f-00cb-4054-9c95-62c880865d68-osw": {
+      "osworld_id": "ed43c15f-00cb-4054-9c95-62c880865d68",
+      "rules": [
+        "osworld-checker",
+        "paths",
+        "window-title-em-dash"
+      ],
+      "override": null,
+      "doubt": null
+    },
+    "libreoffice_impress/3161d64e-3120-47b4-aaad-6a764a92493b-osw": {
+      "osworld_id": "3161d64e-3120-47b4-aaad-6a764a92493b",
+      "rules": [
+        "osworld-checker",
+        "paths",
+        "window-title-em-dash"
+      ],
+      "override": null,
+      "doubt": null
+    },
+    "libreoffice_impress/04578141-1d42-4146-b9cf-6fab4ce5fd74-osw": {
+      "osworld_id": "04578141-1d42-4146-b9cf-6fab4ce5fd74",
+      "rules": [
+        "osworld-checker",
+        "paths",
+        "window-title-em-dash"
+      ],
+      "override": null,
+      "doubt": null
+    }
+  },
+  "dropped": {
+    "vlc/8d9fd4e2-6fdb-46b0-b9b9-02f06495c62f": "is_vlc_fullscreen needs vm_window_size, which the Windows VM server implements with Xlib only",
+    "libreoffice_impress/ef9d12bd-bcee-4ba0-a40e-918400f43ddf": "check_left_panel reads the Linux accessibility tree (AT-SPI), which the Windows VM does not have"
+  }
+}

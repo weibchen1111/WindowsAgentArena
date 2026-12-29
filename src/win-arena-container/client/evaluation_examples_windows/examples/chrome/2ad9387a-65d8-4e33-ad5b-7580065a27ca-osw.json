@@ -1,0 +1,76 @@
+{
+  "id": "2ad9387a-65d8-4e33-ad5b-7580065a27ca-osw",
+  "snapshot": "chrome",
+  "instruction": "Can you make a new folder for me on the bookmarks bar in my internet browser? Let's call it 'Favorites.'",
+  "source": "https://www.youtube.com/watch?v=IN-Eq_UripQ",
+  "config": [
+    {
+      "type": "launch",
+      "parameters": {
+        "command": [
+          "google-chrome",
+          "--remote-debugging-port=1337",
+          "--force-renderer-accessibility"
+        ]
+      }
+    }
+  ],
+  "trajectory": "trajectories/",
+  "related_apps": [
+    "chrome"
+  ],
+  "evaluator": {
+    "postconfig": [
+      {
+        "type": "launch",
+        "parameters": {
+          "command": [
+            "powershell",
+            "-Command",
+            "Stop-Process",
+            "-Name",
+            "chrome"
+          ]
+        }
+      },
+      {
+        "type": "launch",
+        "parameters": {
+          "command": [
+            "google-chrome",
+            "--remote-debugging-port=1337",
+            "--force-renderer-accessibility"
+          ]
+        }
+      },
+      {
+        "type": "sleep",
+        "parameters": {
+          "seconds": 3
+        }
+      }
+    ],
+    "func": "is_expected_bookmarks",
+    "result": {
+      "type": "bookmarks"
+    },
+    "expected": {
+      "type": "rule",
+      "rules": {
+        "type": "bookmark_bar_folders_names",
+        "names": [
+          "Favorites"
+        ]
+      }
+    }
+  },
+  "_ported_from": {
+    "osworld_id": "2ad9387a-65d8-4e33-ad5b-7580065a27ca",
+    "rules": [
+      "chrome-accessibility-flag",
+      "pkill-to-Stop-Process",
+      "socat-dropped-caddy-proxies"
+    ],
+    "note": ""
+  }
+}

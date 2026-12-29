@@ -1,0 +1,45 @@
+{
+  "id": "2cd43775-7085-45d8-89fa-9e35c0a915cf-osw",
+  "snapshot": "libreoffice_impress",
+  "instruction": "Enable auto-save every 3min for me, so that I don't need to hit \"ctrl-s\" that much",
+  "source": "https://www.libreofficehelp.com/enable-autosave-libreoffice/",
+  "config": [
+    {
+      "type": "launch",
+      "parameters": {
+        "command": [
+          "C:\\Program Files\\LibreOffice\\program\\soffice.exe",
+          "--impress"
+        ]
+      }
+    }
+  ],
+  "trajectory": "trajectories/",
+  "related_apps": [
+    "libreoffice_impress"
+  ],
+  "evaluator": {
+    "func": "check_auto_saving_time_osworld",
+    "result": {
+      "type": "vm_file",
+      "strict_read": true,
+      "path": "C:\\Users\\Docker\\AppData\\Roaming\\LibreOffice\\4\\user\\registrymodifications.xcu",
+      "dest": "registrymodifications.xcu"
+    },
+    "expected": {
+      "type": "rule",
+      "rules": {
+        "minutes": 3
+      }
+    }
+  },
+  "_ported_from": {
+    "osworld_id": "2cd43775-7085-45d8-89fa-9e35c0a915cf",
+    "rules": [
+      "libreoffice-to-soffice.exe",
+      "osworld-checker",
+      "paths"
+    ],
+    "note": ""
+  }
+}

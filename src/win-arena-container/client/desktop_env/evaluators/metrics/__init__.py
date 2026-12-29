@@ -158,6 +158,26 @@ from.edge import (
     is_url_shortcut_on_desktop
 )
 
+# OSWorld's own checkers, for the tasks ported from OSWorld (test_osworld.json); WAA's tasks keep the functions above.
+# Imported on first use, so that a problem in them cannot break the evaluation of WAA's own tasks.
+def _osworld(module, name):
+    def metric(*args, **kwargs):
+        import importlib
+        return getattr(importlib.import_module(f"{__name__}.osworld.{module}"), name)(*args, **kwargs)
+    metric.__name__ = f"{name}_osworld"
+    return metric
+
+
+compare_table_osworld = _osworld("table", "compare_table")
+compare_pptx_files_osworld = _osworld("slides", "compare_pptx_files")
+check_presenter_console_disable_osworld = _osworld("slides", "check_presenter_console_disable")
+check_slide_orientation_Portrait_osworld = _osworld("slides", "check_slide_orientation_Portrait")
+evaluate_presentation_fill_to_rgb_distance_osworld = _osworld("slides", "evaluate_presentation_fill_to_rgb_distance")
+check_transition_osworld = _osworld("slides", "check_transition")
+check_page_number_colors_osworld = _osworld("slides", "check_page_number_colors")
+check_image_stretch_and_center_osworld = _osworld("slides", "check_image_stretch_and_center")
+check_auto_saving_time_osworld = _osworld("slides", "check_auto_saving_time")
+
 
 def infeasible():
     pass
